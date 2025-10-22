@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Trust Design System – Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <style>
+    .hero { padding-block: var(--space-7); text-align: center; }
+    .hero .display { margin-bottom: var(--space-4); }
+    .divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(79,195,247,0.5), transparent); box-shadow: 0 0 12px rgba(79,195,247,0.5) inset; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <div class="navbar__brand">DesignMeetTrust</div>
+      <nav class="navbar__links">
+        <a class="navbar__link is-active" href="#home">Home</a>
+        <a class="navbar__link" href="#services">Services</a>
+        <a class="navbar__link" href="#work">Work</a>
+        <a class="navbar__link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-lg">
+      <div class="container center">
+        <div class="stack" style="max-width: 900px;">
+          <h1 class="display glow-pulse">We Build Websites That Work</h1>
+          <p class="h3" style="opacity:0.85;">Futuristic, human, and conversion-focused web experiences for your business.</p>
+          <div class="cluster" style="justify-content:center; margin-top: var(--space-5);">
+            <a href="#contact" class="button button--primary">Let's Build Your Website</a>
+            <a href="#work" class="button button--secondary">View Portfolio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="h1 reveal">Why Choose Us</h2>
+        <div class="grid-12" style="margin-top: var(--space-5);">
+          <div class="card reveal" style="grid-column: span 4;">
+            <div class="card__title">Conversion-Focused</div>
+            <div class="card__body">Clear structure, strong CTAs, and clean design that builds trust and drives results.</div>
+          </div>
+          <div class="card reveal" style="grid-column: span 4;">
+            <div class="card__title">Speed & SEO</div>
+            <div class="card__body">Performance-first builds with technical SEO baked in for discoverability.</div>
+          </div>
+          <div class="card reveal" style="grid-column: span 4;">
+            <div class="card__title">Modern Aesthetic</div>
+            <div class="card__body">Subtle glows, motion, and a cohesive palette for a trustworthy, modern feel.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="container">
+        <h2 class="h1 reveal">Selected Work</h2>
+        <div class="portfolio-grid" style="margin-top: var(--space-5);">
+          <div class="portfolio-card reveal">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop" alt="SaaS dashboard project preview" />
+            <div class="portfolio-card__overlay">
+              <div class="stack" style="align-items: center;">
+                <div class="h3">SaaS Dashboard</div>
+                <a class="button button--secondary" href="#">View Live</a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-card reveal">
+            <img src="https://images.unsplash.com/photo-1551281044-8f45acc3e02e?q=80&w=1200&auto=format&fit=crop" alt="E-commerce homepage design preview" />
+            <div class="portfolio-card__overlay">
+              <div class="stack" style="align-items: center;">
+                <div class="h3">E-commerce</div>
+                <a class="button button--secondary" href="#">View Live</a>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-card reveal">
+            <img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?q=80&w=1200&auto=format&fit=crop" alt="Portfolio website concept preview" />
+            <div class="portfolio-card__overlay">
+              <div class="stack" style="align-items: center;">
+                <div class="h3">Portfolio</div>
+                <a class="button button--secondary" href="#">View Live</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container">
+        <h2 class="h1 reveal">Our Process</h2>
+        <div class="timeline timeline--horizontal" style="margin-top: var(--space-5);">
+          <div class="timeline__step reveal is-active">
+            <div class="timeline__node"></div>
+            <div class="h3">Discover</div>
+            <div class="small" style="opacity: 0.8;">Understand goals and audience</div>
+          </div>
+          <div class="timeline__step reveal">
+            <div class="timeline__node"></div>
+            <div class="h3">Design</div>
+            <div class="small" style="opacity: 0.8;">Craft clean, on-brand UI</div>
+          </div>
+          <div class="timeline__step reveal">
+            <div class="timeline__node"></div>
+            <div class="h3">Build</div>
+            <div class="small" style="opacity: 0.8;">Implement fast & accessible</div>
+          </div>
+          <div class="timeline__step reveal">
+            <div class="timeline__node"></div>
+            <div class="h3">Launch</div>
+            <div class="small" style="opacity: 0.8;">Deploy & measure results</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="h3">DesignMeetTrust</div>
+        <p class="small" style="opacity:0.8;">We build websites that earn trust and conversions.</p>
+      </div>
+      <div>
+        <div class="h3">Quick Links</div>
+        <div class="stack">
+          <a class="small" href="#services">Services</a>
+          <a class="small" href="#work">Work</a>
+          <a class="small" href="#process">Process</a>
+        </div>
+      </div>
+      <div>
+        <div class="h3">Contact</div>
+        <div class="stack">
+          <a class="button button--primary" href="https://wa.me/1234567890" target="_blank" rel="noopener">WhatsApp Us</a>
+          <a class="button button--secondary" href="mailto:hello@example.com">Email Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/interactions.js"></script>
+</body>
+</html>
